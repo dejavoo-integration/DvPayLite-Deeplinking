@@ -273,7 +273,7 @@ public class SampleUriActivity extends AppCompatActivity {
             jsonRequest.put("amount", amount);
             jsonRequest.put("tip", tip);
             jsonRequest.put("applicationType", "DVPAYLITE");
-            jsonRequest.put("refId","DL"+refId);
+            jsonRequest.put("refId",refId);
             jsonRequest.put("MerchantId", merchantId);
             jsonRequest.put("TPN", tpn);
             jsonRequest.put("CustomerMobile", phoneNumber);
